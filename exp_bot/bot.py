@@ -576,29 +576,40 @@ class Bot(discord.Client):
             len(self.command_ids),
         )
 
-    def presence_texts(self) -> list[str]:
+    def presence_slides(self) -> list[tuple[str, int]]:
+        """Devuelve lista de (texto, duracion_segundos): web 5 min, resto 2 min."""
         tokens, users = self.service.store.presence_stats()
-        slides = [f"{tokens:,} tokens · {users:,} users"]
+        slides: list[tuple[str, int]] = [
+            ("www.echocore.dev/null", 300),
+            (f"{tokens:,} tokens · {users:,} users", 120),
+        ]
         media_fn = getattr(self.service.store, "presence_media_stats", None)
         if callable(media_fn):
             try:
                 m = media_fn()
                 slides.append(
-                    f"{int(m['images']):,} imgs · {int(m['videos']):,} videos · {int(m['gifs']):,} gifs"
+                    (f"{int(m['images']):,} imgs · {int(m['videos']):,} videos · {int(m['gifs']):,} gifs", 120)
                 )
                 audio_min = round(float(m["audio_seconds"]) / 60.0, 1)
                 audio_lbl = f"{audio_min:.1f}m" if audio_min >= 0.1 else f"{int(round(float(m['audio_seconds'])))}s"
                 servers = len(getattr(self, "guilds", None) or ())
                 slides.append(
-                    f"{servers:,} servers · {audio_lbl} audio · {int(m['agents']):,} agents"
+                    (f"{servers:,} servers · {audio_lbl} audio · {int(m['agents']):,} agents", 120)
                 )
             except Exception:
                 pass
         return slides
 
+    def presence_texts(self) -> list[str]:
+        return [text for text, _ in self.presence_slides()]
+
     def presence_text(self) -> str:
-        slides = self.presence_texts()
-        return slides[self._presence_index % len(slides)]
+        slides = self.presence_slides()
+        return slides[self._presence_index % len(slides)][0]
+
+    def presence_duration(self) -> int:
+        slides = self.presence_slides()
+        return slides[self._presence_index % len(slides)][1]
 
     def presence_activities(self) -> list[discord.BaseActivity]:
         """Devuelve Watching /modelo + CustomActivity (stats rotativos)."""
@@ -657,10 +668,10 @@ class Bot(discord.Client):
             log.warning("presence_update_failed", exc_info=True)
 
     async def _presence_loop(self):
-        """Rota el estado del bot cada 2 minutos (tokens/users · imgs/videos/gifs · servers/audio/agents)."""
+        """Rota el estado del bot (www.echocore.dev/null 5 min; resto de stats cada 2 min)."""
         while not self.is_closed():
-            await asyncio.sleep(120)
-            slides = self.presence_texts()
+            await asyncio.sleep(self.presence_duration())
+            slides = self.presence_slides()
             self._presence_index = (self._presence_index + 1) % max(1, len(slides))
             await self.update_presence()
 
