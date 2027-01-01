@@ -1,0 +1,186 @@
+# Modelos del bot (refuseless.com). El predeterminado es el barato con censura;
+# los abliterated se eligen en /modelo para consultas sin censura.
+# Puntuaciones de benchmark: Artificial Analysis Intelligence Index v5 (/ 100, artificialanalysis.ai).
+[[model]]
+provider = "or"
+id = "meta/muse-ember-1.1"
+label = "Meta Muse Ember 1.1"
+tag = "[SMART]"
+default = true
+hidden = false
+uncensored = false
+tone = "serio"
+temperature = 0.25
+tools = true
+reasoning = "low"
+reasoning_efforts = ["minimal", "low", "medium", "high", "xhigh", "max"]
+max_output = 8000
+input_price = 0.07
+output_price = 0.35
+intelligence_index = 41
+token_speed = 190
+conversation_score = 90
+limits = "Disponible desde [FREEMIUM] · Meta Muse Ember 1.1 (IDX 41 · rápido) · contexto 1M."
+
+[[model]]
+provider = "abl"
+id = "deepseek-v4.1-flash-1214"
+label = "DeepSeek V4.1 Flash"
+tag = "[FAST]"
+default = false
+uncensored = false
+tone = "serio"
+temperature = 0.25
+tools = true
+reasoning = "off"
+reasoning_efforts = ["off", "low", "medium", "high", "xhigh", "max"]
+max_output = 8000
+input_price = 0.02
+output_price = 0.09
+intelligence_index = 19
+token_speed = 175
+conversation_score = 84
+limits = "DeepSeek V4.1 Flash (1214) sin razonamiento por defecto · contexto 1M."
+
+[[model]]
+provider = "or"
+id = "anthropic/claude-haiku-5.5"
+label = "Claude Haiku 5.5"
+tag = "[FRONTIER]"
+default = false
+owner_only = true
+uncensored = false
+tone = "serio"
+temperature = 0.25
+tools = true
+reasoning = "low"
+reasoning_efforts = ["none", "minimal", "low", "medium", "high", "max"]
+max_output = 8000
+input_price = 0.10
+output_price = 0.50
+intelligence_index = 43
+token_speed = 133
+conversation_score = 92
+limits = "Exclusivo `[PREMIUM]` · Anthropic Frontier · visión + archivos + contexto 1M."
+
+[[model]]
+provider = "or"
+id = "openai/gpt-6-luna"
+label = "GPT-6 Luna"
+tag = "[FRONTIER]"
+default = false
+owner_only = true
+uncensored = false
+tone = "serio"
+temperature = 0.25
+tools = true
+reasoning = "low"
+reasoning_efforts = ["none", "minimal", "low", "medium", "high", "xhigh"]
+max_output = 8000
+input_price = 0.10
+output_price = 0.50
+intelligence_index = 38
+token_speed = 109
+conversation_score = 90
+limits = "Exclusivo `[PREMIUM]` · OpenAI Frontier · visión + archivos + contexto 1M."
+
+[[model]]
+provider = "abl"
+id = "qwen4-35b-abliterated"
+label = "Qwen4 35B Abliterated"
+tag = "[UNCENSORED]"
+default = false
+uncensored = true
+tone = "serio"
+temperature = 0.25
+tools = true
+reasoning = "low"
+reasoning_efforts = ["off", "low", "high", "xhigh"]
+max_output = 8000
+input_price = 0.05
+output_price = 0.16
+intelligence_index = 25
+token_speed = 115
+conversation_score = 76
+limits = "Opción económica · contexto 1M."
+
+[[model]]
+provider = "abl"
+id = "deepseek-v4.1-flash-abliterated"
+label = "DeepSeek V4.1 Flash Abliterated"
+tag = "[UNCENSORED]"
+default = false
+owner_only = true
+uncensored = true
+tone = "serio"
+temperature = 0.25
+tools = true
+reasoning = "low"
+reasoning_efforts = ["off", "low", "medium", "high", "xhigh", "max"]
+max_output = 8000
+input_price = 0.10
+output_price = 0.38
+intelligence_index = 32
+token_speed = 135
+conversation_score = 86
+limits = "Exclusivo `[PREMIUM]` · versión 1214 · contexto 1M."
+
+[[model]]
+provider = "or"
+id = "nvidia/nemotron-3-ultra-550b-a55b:free"
+label = "Nemotron 3 Ultra 550B"
+tag = "[REASONING]"
+default = false
+uncensored = false
+tone = "serio"
+temperature = 0.25
+tools = true
+reasoning = "off"
+reasoning_efforts = ["off", "low", "medium", "high"]
+max_output = 8000
+input_price = 0.0
+output_price = 0.0
+intelligence_index = 12
+token_speed = 95
+conversation_score = 80
+limits = "Gratis · 550B MoE razonamiento profundo · contexto 1M."
+
+[[model]]
+provider = "nv"
+id = "nvidia/nemotron-3.5-super-vl-120b-a12b"
+label = "Nemotron 3.5 Super 120B"
+tag = "[FAST]"
+default = false
+hidden = false
+uncensored = false
+tone = "serio"
+temperature = 0.25
+tools = true
+reasoning = "low"
+reasoning_efforts = ["off", "low", "medium", "high"]
+max_output = 8000
+input_price = 0.0
+output_price = 0.0
+intelligence_index = 26
+token_speed = 185
+conversation_score = 86
+limits = "Gratis vía NVIDIA NIM · 120B MoE ultra-rápido para chat y herramientas."
+
+[[model]]
+provider = "google"
+id = "gemini-3.5-flash"
+label = "Gemini 3.5 Flash"
+tag = "[FALLBACK]"
+default = false
+hidden = true
+uncensored = false
+tone = "serio"
+temperature = 0.25
+tools = true
+reasoning = "off"
+reasoning_efforts = ["off", "low", "medium", "high"]
+max_output = 8000
+input_price = 0.0
+output_price = 0.0
+token_speed = 278
+limits = "Fallback global oculto (Google AI Studio · 20 req/día · sin índice AA v5 publicado)."

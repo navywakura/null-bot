@@ -1,0 +1,10 @@
+.venv/
+.env
+.discordtoken
+data/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+NullGuard/
+bench_v22_vs_v23/

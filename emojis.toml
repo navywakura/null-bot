@@ -1,0 +1,539 @@
+# Emojis de aplicación de NullRouter (disponibles en todo Discord).
+[glm]
+name = "exp_glm"
+id = 1580086430246371398
+[deepseek]
+name = "exp_deepseek"
+id = 1580086433073463328
+[nvidia]
+name = "exp_nvidia"
+id = 1580086435594379264
+[openai]
+name = "exp_openai"
+id = 1580086438463012997
+[claude]
+name = "exp_claude"
+id = 1580086440912756879
+[qwen]
+name = "exp_qwen"
+id = 1580086444410535936
+[mimo]
+name = "exp_mimo"
+id = 1580086447132643371
+[tor]
+name = "exp_tor"
+id = 1580086451251454103
+[loading]
+name = "loading"
+id = 1580086454464417932
+animated = true
+[flux]
+name = "exp_flux"
+id = 1580086457039724606
+[particle]
+name = "exp_particle"
+id = 1580086460508536832
+[flint]
+name = "exp_flint"
+id = 1580086462882513118
+[vip]
+name = "vip"
+id = 1580086465897963650
+[check]
+name = "white_check"
+id = 1580090567709298711
+animated = true
+[google]
+name = "exp_google"
+id = 1580086473301032971
+[trash]
+name = "exp_trash"
+id = 1580086476505350285
+[typing]
+name = "exp_typing"
+id = 1580086478950637651
+animated = true
+[yarn]
+name = "exp_yarn"
+id = 1580086482301878292
+[rank_top1]
+name = "rank_diamond"
+id = 1580097015608643664
+[rank_top2]
+name = "rank_gold"
+id = 1580097017223319702
+[rank_top3]
+name = "rank_white"
+id = 1580097018762891264
+[rank_voice]
+name = "rank_waveform"
+id = 1580097020201402449
+[rank_trophy]
+name = "rank_trophy"
+id = 1580097021828927508
+[rank_msg]
+name = "rank_chat"
+id = 1580098011873157130
+[meta]
+name = "exp_meta"
+id = 1580442729429602305
+[openrouter]
+name = "exp_openrouter"
+id = 1583066843420168375
+[groq]
+name = "exp_groq"
+id = 1583066847329386500
+[refuseless]
+name = "exp_refuseless"
+id = 1583066851519365303
+[xai]
+name = "exp_xai"
+id = 1583066855398965300
+[mistral]
+name = "exp_mistral"
+id = 1583066859538751618
+[cohere]
+name = "exp_cohere"
+id = 1583066863598964837
+[perplexity]
+name = "exp_perplexity"
+id = 1583066867319443668
+[moonshot]
+name = "exp_moonshot"
+id = 1583066871526326282
+[minimax]
+name = "exp_minimax"
+id = 1583066876160901121
+[microsoft]
+name = "exp_microsoft"
+id = 1583066880095035443
+[amazon]
+name = "exp_amazon"
+id = 1583066884419620894
+[bytedance]
+name = "exp_bytedance"
+id = 1584963865207246968
+[alibaba]
+name = "exp_alibaba"
+id = 1584963867799462088
+[gemini]
+name = "exp_gemini"
+id = 1584963869644951645
+
+# RPG & Economy UI Application Emojis (Null v2.4.2)
+[rpg_credit]
+name = "null_rpg_credit"
+id = 1587564983447855215
+[rpg_shard]
+name = "null_rpg_shard"
+id = 1587564986585063455
+[rpg_local_coin]
+name = "null_rpg_local_coin"
+id = 1587564989173075969
+[slot_seven]
+name = "null_slot_seven"
+id = 1587564992851349524
+[slot_diamond]
+name = "null_slot_diamond"
+id = 1587564995883827251
+[slot_star]
+name = "null_slot_star"
+id = 1587564998501335184
+[slot_cherry]
+name = "null_slot_cherry"
+id = 1587565002166898819
+[slot_bell]
+name = "null_slot_bell"
+id = 1587565005275013241
+[slot_coin]
+name = "null_slot_coin"
+id = 1587565010555768934
+[slot_null]
+name = "null_slot_null"
+id = 1587565013588123854
+[stat_affection]
+name = "null_stat_affection"
+id = 1587565016469602356
+[stat_hunger]
+name = "null_stat_hunger"
+id = 1587565019648761856
+[stat_hygiene]
+name = "null_stat_hygiene"
+id = 1587565022622785748
+[stat_atk]
+name = "null_stat_atk"
+id = 1587565025860517999
+[stat_def]
+name = "null_stat_def"
+id = 1587565028989735023
+[stat_hunt]
+name = "null_stat_hunt"
+id = 1587565032051314698
+[stat_res]
+name = "null_stat_res"
+id = 1587565035650293841
+[rpg_lock]
+name = "null_rpg_lock"
+id = 1587565039009792031
+[rarity_common]
+name = "null_rarity_common"
+id = 1587565042209923244
+[rarity_rare]
+name = "null_rarity_rare"
+id = 1587565045162967184
+[rarity_epic]
+name = "null_rarity_epic"
+id = 1587565048195326065
+[rarity_mythic]
+name = "null_rarity_mythic"
+id = 1587565051424940275
+[rpg_egg]
+name = "null_rpg_egg"
+id = 1587565054834905210
+[rpg_trophy]
+name = "null_rpg_trophy"
+id = 1587565057980764221
+[help_economy]
+name = "help_economy"
+id = 1587574623820841104
+[help_rpg]
+name = "help_rpg"
+id = 1587574626861580600
+[rpg_pickaxe]
+name = "null_rpg_pickaxe"
+id = 1587583190351089794
+[rpg_crate]
+name = "null_rpg_crate"
+id = 1587583192100249781
+
+# RPG Fish, Minerals, Consumables & Pets Pixel-Art Emojis (Null v2.4.2)
+[sardine_silver]
+name = "nr_sardine_silver"
+id = 1587704715486044332
+[carp_river]
+name = "nr_carp_river"
+id = 1587704717847429201
+[mackerel_blue]
+name = "nr_mackerel_blue"
+id = 1587704721336963103
+[shrimp_glass]
+name = "nr_shrimp_glass"
+id = 1587704724164186134
+[crab_shore]
+name = "nr_crab_shore"
+id = 1587704727322370089
+[clownfish_reef]
+name = "nr_clownfish_reef"
+id = 1587704729943801958
+[puffer_spiky]
+name = "nr_puffer_spiky"
+id = 1587704732502331515
+[squid_ink]
+name = "nr_squid_ink"
+id = 1587704735434280961
+[lobster_red]
+name = "nr_lobster_red"
+id = 1587704739313881108
+[octopus_coral]
+name = "nr_octopus_coral"
+id = 1587704742212145182
+[tuna_imperial]
+name = "nr_tuna_imperial"
+id = 1587704745710059612
+[shark_reef]
+name = "nr_shark_reef"
+id = 1587704748629434440
+[rare_koi_gold]
+name = "nr_rare_koi_gold"
+id = 1587704751313653942
+[rare_puffer_jade]
+name = "nr_rare_puffer_jade"
+id = 1587704753972973712
+[rare_crimson_lobster]
+name = "nr_rare_crimson_lobster"
+id = 1587704756791410709
+[rare_king_crab]
+name = "nr_rare_king_crab"
+id = 1587704759127769175
+[rare_pearl_oyster]
+name = "nr_rare_pearl_oyster"
+id = 1587704762202202203
+[rare_spiral_nautilus]
+name = "nr_rare_spiral_nautilus"
+id = 1587704765301919784
+[rare_crystal_shrimp]
+name = "nr_rare_crystal_shrimp"
+id = 1587704767998595155
+[rare_moon_jelly]
+name = "nr_rare_moon_jelly"
+id = 1587704770716639374
+[rare_reef_coral_crown]
+name = "nr_rare_reef_coral_crown"
+id = 1587704773946376242
+[rare_sea_turtle]
+name = "nr_rare_sea_turtle"
+id = 1587704776718811167
+[rare_arctic_seal]
+name = "nr_rare_arctic_seal"
+id = 1587704779256234004
+[rare_river_otter]
+name = "nr_rare_river_otter"
+id = 1587704781806501980
+[rare_phantom_squid]
+name = "nr_rare_phantom_squid"
+id = 1587704784444727306
+[rare_abyss_octopus]
+name = "nr_rare_abyss_octopus"
+id = 1587704786931687627
+[rare_azure_dolphin]
+name = "nr_rare_azure_dolphin"
+id = 1587704789662441652
+[rare_great_shark]
+name = "nr_rare_great_shark"
+id = 1587704793378463956
+[rare_swamp_croc]
+name = "nr_rare_swamp_croc"
+id = 1587704796259946506
+[rare_emperor_penguin]
+name = "nr_rare_emperor_penguin"
+id = 1587704799925772390
+[rare_cobalt_marlin]
+name = "nr_rare_cobalt_marlin"
+id = 1587704802693881888
+[rare_sunken_anchor]
+name = "nr_rare_sunken_anchor"
+id = 1587704805260787814
+[rare_trident_relic]
+name = "nr_rare_trident_relic"
+id = 1587704807475384414
+[rare_mist_whale]
+name = "nr_rare_mist_whale"
+id = 1587704811053252700
+[rare_starlight_whale]
+name = "nr_rare_starlight_whale"
+id = 1587704814085742725
+[rare_null_leviathan]
+name = "nr_rare_null_leviathan"
+id = 1587704816774291616
+[coal_chunk]
+name = "nr_coal_chunk"
+id = 1587704820972789841
+[copper_vein]
+name = "nr_copper_vein"
+id = 1587704823908798587
+[iron_nodule]
+name = "nr_iron_nodule"
+id = 1587704826844938262
+[quartz_white]
+name = "nr_quartz_white"
+id = 1587704829990404128
+[pyrite_cube]
+name = "nr_pyrite_cube"
+id = 1587704832771231905
+[basalt_slab]
+name = "nr_basalt_slab"
+id = 1587704835342336119
+[silver_nugget]
+name = "nr_silver_nugget"
+id = 1587704838014242857
+[amethyst_cluster]
+name = "nr_amethyst_cluster"
+id = 1587704840656658482
+[amber_resin]
+name = "nr_amber_resin"
+id = 1587704843152396299
+[obsidian_shard]
+name = "nr_obsidian_shard"
+id = 1587704846067433623
+[titanium_vein]
+name = "nr_titanium_vein"
+id = 1587704848936075284
+[platinum_core]
+name = "nr_platinum_core"
+id = 1587704851457114112
+[rare_ruby_heart]
+name = "nr_rare_ruby_heart"
+id = 1587704854384484352
+[rare_sapphire_deep]
+name = "nr_rare_sapphire_deep"
+id = 1587704857018634345
+[rare_emerald_crown]
+name = "nr_rare_emerald_crown"
+id = 1587704859627487325
+[rare_topaz_solar]
+name = "nr_rare_topaz_solar"
+id = 1587704862513303614
+[rare_opal_fire]
+name = "nr_rare_opal_fire"
+id = 1587704865134608566
+[rare_jade_tablet]
+name = "nr_rare_jade_tablet"
+id = 1587704868632662112
+[rare_moonstone_orb]
+name = "nr_rare_moonstone_orb"
+id = 1587704871203766355
+[rare_sunstone_prism]
+name = "nr_rare_sunstone_prism"
+id = 1587704874059960442
+[rare_aquamarine_drop]
+name = "nr_rare_aquamarine_drop"
+id = 1587704877008560268
+[rare_garnet_star]
+name = "nr_rare_garnet_star"
+id = 1587704879495774379
+[rare_turquoise_vein]
+name = "nr_rare_turquoise_vein"
+id = 1587704882767339590
+[rare_bismuth_step]
+name = "nr_rare_bismuth_step"
+id = 1587704884977733687
+[rare_diamond_frost]
+name = "nr_rare_diamond_frost"
+id = 1587704887905488897
+[rare_alexandrite_eye]
+name = "nr_rare_alexandrite_eye"
+id = 1587704890891706458
+[rare_meteorite_iron]
+name = "nr_rare_meteorite_iron"
+id = 1587704893366472784
+[rare_tanzanite_spire]
+name = "nr_rare_tanzanite_spire"
+id = 1587704895966945380
+[rare_painite_crimson]
+name = "nr_rare_painite_crimson"
+id = 1587704898437259329
+[rare_gold_vein_pure]
+name = "nr_rare_gold_vein_pure"
+id = 1587704901289377922
+[rare_void_onyx]
+name = "nr_rare_void_onyx"
+id = 1587704904162746438
+[rare_lightning_fulgurite]
+name = "nr_rare_lightning_fulgurite"
+id = 1587704907115405402
+[rare_stardust_geode]
+name = "nr_rare_stardust_geode"
+id = 1587704910227701790
+[rare_chrono_crystal]
+name = "nr_rare_chrono_crystal"
+id = 1587704912924647424
+[rare_nebula_diamond]
+name = "nr_rare_nebula_diamond"
+id = 1587704915160207363
+[rare_null_monolith]
+name = "nr_rare_null_monolith"
+id = 1587704918503071887
+[pet_kibble]
+name = "nr_pet_kibble"
+id = 1587704921275498506
+[pet_feast]
+name = "nr_pet_feast"
+id = 1587704923787890750
+[pet_toy]
+name = "nr_pet_toy"
+id = 1587704926484693046
+[pet_soap]
+name = "nr_pet_soap"
+id = 1587704929009799178
+[incubator_boost_1h]
+name = "nr_incubator_boost_1h"
+id = 1587704931731767318
+[incubator_instant]
+name = "nr_incubator_instant"
+id = 1587704934520979466
+[slime_null]
+name = "nr_slime_null"
+id = 1587704937050013787
+[kit_fox]
+name = "nr_kit_fox"
+id = 1587704940472828015
+[moss_frog]
+name = "nr_moss_frog"
+id = 1587704943240937552
+[byte_cat]
+name = "nr_byte_cat"
+id = 1587704945845735654
+[pebble_owl]
+name = "nr_pebble_owl"
+id = 1587704948576227338
+[spark_mouse]
+name = "nr_spark_mouse"
+id = 1587704951407386745
+[frost_wolf]
+name = "nr_frost_wolf"
+id = 1587704953969967104
+[coral_drake]
+name = "nr_coral_drake"
+id = 1587704956612509856
+[ember_lynx]
+name = "nr_ember_lynx"
+id = 1587704959560847442
+[lunar_moth]
+name = "nr_lunar_moth"
+id = 1587704965869342853
+[prism_koi]
+name = "nr_prism_koi"
+id = 1587704968553693227
+[gale_hawk]
+name = "nr_gale_hawk"
+id = 1587704972294750240
+[void_panther]
+name = "nr_void_panther"
+id = 1587704975499198618
+[chrono_stag]
+name = "nr_chrono_stag"
+id = 1587704977973977148
+[aether_wyrm]
+name = "nr_aether_wyrm"
+id = 1587704981245530235
+[plasma_phoenix]
+name = "nr_plasma_phoenix"
+id = 1587704983720169523
+[obsidian_golem]
+name = "nr_obsidian_golem"
+id = 1587704986639540396
+[celestial_kitsune]
+name = "nr_celestial_kitsune"
+id = 1587704989504114711
+[eclipse_leviathan]
+name = "nr_eclipse_leviathan"
+id = 1587704992960094220
+[singularity_seraph]
+name = "nr_singularity_seraph"
+id = 1587704996281983016
+
+# Phoney Icons8 Application Emojis
+[phoney_call]
+name = "phoney_call"
+id = 1587811717008588860
+[phoney_incoming]
+name = "phoney_incoming"
+id = 1587811719730696294
+[phoney_hangup]
+name = "phoney_hangup"
+id = 1587811722251739146
+[phoney_connected]
+name = "phoney_connected"
+id = 1587812492346790003
+[phoney_busy]
+name = "phoney_busy"
+id = 1587812499116392448
+[phoney_redial]
+name = "phoney_redial"
+id = 1587811730178842688
+[phoney_random]
+name = "phoney_random"
+id = 1587811733081292924
+[phoney_image]
+name = "phoney_image"
+id = 1587811735933288522
+
+[ui_prev]
+name = "ui_prev"
+id = 1588307867235258379
+animated = false
+
+[ui_next]
+name = "ui_next"
+id = 1588307868325777561
+animated = false

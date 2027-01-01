@@ -1,0 +1,1 @@
+# Un dominio por línea. Subdominios también se bloquean.
